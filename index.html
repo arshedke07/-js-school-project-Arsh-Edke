@@ -1,81 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<style>
-  :root {
-    --bg-color: #ffffff;
-    --text-color: #000000;
-    --header-bg: #f0f0f0;
-    --nav-bg: #e0e0e0;
-  }
-
-  body.dark-theme {
-    --bg-color: #1e1e1e;
-    --text-color: #ffffff;
-    --header-bg: #333333;
-    --nav-bg: #444444;
-  }
-
-  nav {
-    background-color: var(--nav-bg);
-    padding: 1rem 2rem;
-  }
-
-  header {
-    font-size: 35px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 2rem;
-    background-color: var(--header-bg);
-  }
-
-  body {
-    background-color: var(--bg-color);
-    color: var(--text-color);
-  }
-</style>
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TImeline App</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <title>Skill Evolution Timeline</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #000;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .event {
+      border-left: 4px solid #4cafef;
+      transition: background 0.3s;
+    }
+
+    .skill-progress {
+      height: 6px;
+      background: #ddd;
+      margin-top: 0.5rem;
+    }
+
+    .skill-progress div {
+      height: 100%;
+      background: #4cafef;
+    }
+
+    /* Dark mode styles */
+    body.dark {
+      background: #1e1e1e;
+      color: #f4f4f4;
+    }
+
+    body.dark .event {
+      background: #2a2a2a !important;
+    }
+
+    body.dark nav {
+      background: #333 !important;
+    }
+
+    body.dark .skill-progress {
+      background: #555;
+    }
+  </style>
 </head>
 
 <body>
-  <header>
-    <div id="logo">Timeline App</div>
-  </header>
 
-  <nav>
-    <div class="container" id="filters">
-      <!-- Filters will be added here in future -->
-      <a href="#">Home</a>
-      <a href="#">Events</a>
-      <a href="#">About</a>
-    </div>
-    <button id="button"> Toggle Theme</button>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary px-3">
+    <h2 class="navbar-brand m-0">Skill Timeline</h2>
+    <button id="theme-toggle" class="btn btn-light btn-sm ms-auto">Dark Mode</button>
   </nav>
 
-  <main>
-    <p>This is the main tag</p>
-    <section id="timeline">
-      <p>this is the section tag with id = timeline</p>
-      <article class="timeline-event">
-        <p>this is the article tag with id = timeline-event</p>
-        <p>Short event details here.</p>
-      </article>
-    </section>
-  </main>
+  <div class="timeline container mt-4">
+    <div class="event bg-white rounded shadow-sm p-3 mb-3">
+      <h3>Learned basic HTML tags</h3>
+      <small class="text-muted">Jan 2024 — HTML</small>
+      <div class="skill-progress">
+        <div style="width: 20%;"></div>
+      </div>
+    </div>
 
-  <div id="modal">
+    <div class="event bg-white rounded shadow-sm p-3 mb-3">
+      <h3>Built my first styled webpage</h3>
+      <small class="text-muted">Mar 2024 — CSS</small>
+      <div class="skill-progress">
+        <div style="width: 35%;"></div>
+      </div>
+    </div>
 
+    <div class="event bg-white rounded shadow-sm p-3 mb-3">
+      <h3>Made an interactive to-do app</h3>
+      <small class="text-muted">Jun 2024 — JavaScript</small>
+      <div class="skill-progress">
+        <div style="width: 50%;"></div>
+      </div>
+    </div>
   </div>
 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+
   <script>
-    const button = document.getElementById('button');
-    button.addEventListener('click', () => {
-      document.body.classList.toggle('dark-theme');
+    const toggleBtn = document.getElementById('theme-toggle');
+    toggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      toggleBtn.textContent = document.body.classList.contains('dark') ? 'Light Mode' : 'Dark Mode';
     });
   </script>
 
