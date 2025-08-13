@@ -1,0 +1,66 @@
+[
+    {
+        "year": "Jan 2024",
+        "title": "Learned Basic HTML Tags",
+        "description": "Started my web development journey by learning basic HTML tags like headings, paragraphs, lists, links, and images.",
+        "category": "HTML",
+        "progress": 20,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg"
+    },
+    {
+        "year": "Feb 2024",
+        "title": "Styled Websites with CSS",
+        "description": "Explored CSS for styling webpages, including colors, typography, layouts, and responsive design.",
+        "category": "CSS",
+        "progress": 35,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg"
+    },
+    {
+        "year": "Mar 2024",
+        "title": "JavaScript Basics",
+        "description": "Learned the fundamentals of JavaScript including variables, functions, loops, and events.",
+        "category": "JavaScript",
+        "progress": 50,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png"
+    },
+    {
+        "year": "Apr 2024",
+        "title": "Built a Portfolio Website",
+        "description": "Created a personal portfolio site to showcase projects and skills.",
+        "category": "Web Development",
+        "progress": 60,
+        "image": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+    },
+    {
+        "year": "May 2024",
+        "title": "Learned Java OOP",
+        "description": "Studied object-oriented programming concepts in Java such as classes, objects, inheritance, and polymorphism.",
+        "category": "Java",
+        "progress": 70,
+        "image": "https://upload.wikimedia.org/wikipedia/en/3/30/Java_programming_language_logo.svg"
+    },
+    {
+        "year": "Jun 2024",
+        "title": "Database Integration",
+        "description": "Learned to connect web applications to a database using SQL and perform CRUD operations.",
+        "category": "Databases",
+        "progress": 75,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Sql_data_base_with_logo.png"
+    },
+    {
+        "year": "Jul 2024",
+        "title": "Built Workout Planner with GoFiber",
+        "description": "Developed a workout planner app using GoFiber, PostgreSQL, and HTML forms.",
+        "category": "Go",
+        "progress": 80,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Go_Logo_Blue.svg"
+    },
+    {
+        "year": "Aug 2024",
+        "title": "Implemented JWT Authentication",
+        "description": "Integrated token-based authentication using JWTs for secure role-based access.",
+        "category": "Backend Development",
+        "progress": 85,
+        "image": "https://jwt.io/img/logo-asset.svg"
+    }
+]
